@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-elicitation-schema-broker"
+version = "0.1.0"
+description = "Validates MCP Elicitation Form Mode primitive schemas while blocking credential fields in Form Mode and managing URL Mode OOB routing and single-use expiry state"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-elicitation-schema-broker = "mcp_elicitation_schema_broker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_elicitation_schema_broker*"]
